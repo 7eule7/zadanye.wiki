@@ -34,14 +34,46 @@ HTTP работает по принципу запрос-ответ: клиен�
 
 {|
 !Метод 
-!Описание 
+!Описание
+!Пример
 |-
 |'''GET'''
 |Самый популярный из используемых методов, используется для получения заданных в форме URI данных. Если запрашиваемый ресурс является программой, то возвращается результат ее выполнения.
+|<pre>GET / HTTP/1.1
+Host: adress.ru</pre>
 |-
 |'''HEAD'''
 |Аналогичен GET, но не возвращает тело ресурса и используется в основном для тестирования гипертекстовых ссылок и проверки наличия ресурса.
 |-
 |'''POST'''
 |Используется для передачи каких-либо данных ресурсу, в том числе взаимодействии с базами данных и внешними исполняемыми программами. Например, в блогах посетители размещают записи и комментарии в html-форму, после чего передают их серверу методом POST (откуда и название "посты" в блогах). С помощью этого же метода обычно загружают файлы на сервер.
+|<pre>POST / HTTP/1.1
+Host: Anymail.ru
+User-Agent: Mozilla/5.0 (X11; OperationalSystem x86_64; rv:49.0) Gecko/20100101 Firefox/5.0
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+Accept-Language: en-US,en;q=0.5
+Accept-Encoding: gzip, deflate, br
+Content-Type: application/x-www-form-urlencoded
+Referer: https://Anymail.ru/
+Content-Length: 0
+Origin: https://Anothermail.ru
+Connection: keep-alive
+(пустая строка)
+(отсутствующая преамбула)
+--Asrf456BGe4h
+Content-Disposition: form-data; name="DestAddress"
+(пустая строка)
+Someone@anothermail.ru
+--Asrf456BGe4h
+Content-Disposition: form-data; name="MessageTitle"
+(пустая строка)
+Олег!
+--Asrf456BGe4h
+Content-Disposition: form-data; name="MessageText"
+(пустая строка)
+Ты не ты когда ты Игорь!
+--Asrf456BGe4h--
+(отсутствующий эпилог)
 |}
+
+В качестве ответа сервера, например, на запрос GET и HEAD приходят ценные сведения о кодировке, языках, методе передачи,
