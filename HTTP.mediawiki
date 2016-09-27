@@ -84,7 +84,7 @@ Host: <Версия HTTP>
 ----
 
 Использованные статьи:<br/>
-https://ru.wikipedia.org/wiki/HTTP <br/>
+* https://ru.wikipedia.org/wiki/HTTP <br/>
 https://ru.wikipedia.org/wiki/URI <br/>
 https://habrahabr.ru/post/308846/ <br/>
 http://citforum.ru/internet/services/services0308.shtml <br/>
