@@ -79,3 +79,17 @@ Host: <Версия HTTP>
 |Выступающий в роли шлюза или прокси сервер не дождался ответа от вышестоящего сервера
 |}
 
+У HTTP есть важное расширение HTTPS, которое не является самостоятельным протоколом, но служит для безопасной передачи запросов и ответов, позволяя избегать прослушивания сетевого соединения с помощью шифрованных транспортных механизмов SSL и [ https://ru.wikipedia.org/wiki/TLS TLS]. По умолчанию HTTPS использует 443 TLS-порт. Как правило, его не используют, в том числе потому что подобное соединение более медленное, но при передаче личных данных пользователя (например, номера телефона, кредитной карты или паролей), использование HTTPS более актуально.
+
+----
+
+Использованные статьи:
+https://ru.wikipedia.org/wiki/HTTP
+https://ru.wikipedia.org/wiki/URI
+https://habrahabr.ru/post/308846/
+http://citforum.ru/internet/services/services0308.shtml
+http://ruseller.com/lessons.php?rub=28&id=1726
+https://habrahabr.ru/post/215117/
+http://www.4stud.info/web-programming/protocol-http.html
+https://ru.wikipedia.org/wiki/HTTPS
+https://habrahabr.ru/post/188042/
