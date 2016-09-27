@@ -84,12 +84,12 @@ Host: <Версия HTTP>
 ----
 
 Использованные статьи:<br/>
-* https://ru.wikipedia.org/wiki/HTTP <br/>
-https://ru.wikipedia.org/wiki/URI <br/>
-https://habrahabr.ru/post/308846/ <br/>
-http://citforum.ru/internet/services/services0308.shtml <br/>
-http://ruseller.com/lessons.php?rub=28&id=1726 <br/>
-https://habrahabr.ru/post/215117/ <br/>
-http://www.4stud.info/web-programming/protocol-http.html <br/>
-https://ru.wikipedia.org/wiki/HTTPS <br/>
-https://habrahabr.ru/post/188042/ <br/>
+# https://ru.wikipedia.org/wiki/HTTP <br/>
+# https://ru.wikipedia.org/wiki/URI <br/>
+# https://habrahabr.ru/post/308846/ <br/>
+# http://citforum.ru/internet/services/services0308.shtml <br/>
+# http://ruseller.com/lessons.php?rub=28&id=1726 <br/>
+# https://habrahabr.ru/post/215117/ <br/>
+# http://www.4stud.info/web-programming/protocol-http.html <br/>
+# https://ru.wikipedia.org/wiki/HTTPS <br/>
+# https://habrahabr.ru/post/188042/ <br/>
