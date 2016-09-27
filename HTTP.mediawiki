@@ -83,7 +83,7 @@ Host: <Версия HTTP>
 
 ----
 
-Использованные статьи:
+Использованные статьи:<br/>
 https://ru.wikipedia.org/wiki/HTTP <br/>
 https://ru.wikipedia.org/wiki/URI
 * https://habrahabr.ru/post/308846/
